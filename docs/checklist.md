@@ -9,6 +9,7 @@ project's Google Keep note; update both when status changes.
 - [x] Grammar Class
 - [x] Semantic analysis
 - [x] Parser Implementation
+- [ ] AST implementation
 - [ ] Semantic Representation
 - [ ] File handling
 - [ ] Translation Schema

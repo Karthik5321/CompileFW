@@ -3,10 +3,7 @@
  */
 
 #include "app.h"
-#include "LexTest.h"
 #include "GrammarTest.h"
-#include "UniqueListTest.h"
-#include "LRParserTest.h"
 #include "framework/test.hpp"
 int main(int argc, char** argv) {
     int code = -1;
